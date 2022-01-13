@@ -1,5 +1,3 @@
-# Lecture 1  (1/13/2020)
-
 **Tuesday: run the hello world java program on computer.**  
 ___
 ## What java has? 
@@ -12,4 +10,12 @@ ___
 
 Download the JDK Version with LTS (long term support)
 - Note: Adpot open JDK can setup the Java
+
+## Run Java code
+```
+cd [dir]
+javac [name].java // creating Bytecode, [name].class
+java name // run java Bytecode
+
+```
 
