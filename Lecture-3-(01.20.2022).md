@@ -48,9 +48,8 @@ String s = scanner.next();
 ---
 
 ## Flow of Control
-<br>  
-
-### 1. if statement
+### 1. Branching: if & swtich 
+1. if statement
 ```java
 if (number is even) {
     System.out.println("even");
@@ -58,5 +57,75 @@ if (number is even) {
     ...
 } else {
     ...
+}
+```
+2. swtich statement
+```java
+swtich (choice) {
+    case 1:
+        ...
+        break;
+    case 2:
+        ...
+        break;
+    case 3:
+        ...
+        break;
+    default:
+        ...
+}
+```
+It's similar to `go to` statement, it just goes to the line and excute fromt that line to the end (if no break).  But there is benefit.
+```java 
+witch (major) {
+    case "csc":
+    case "CSC":
+        System.out.println("computer sciense");
+        break;
+    default:
+        System.out.println("That default");
+}
+```
+
+### 2. Iteration: while & for loop 
+1. while loop
+```java
+    while (statement ture) {
+        // task
+    }
+```
+- counter control iteration (definite control):
+    >The loop condition tests the value of a counter against a
+pre-defined limit.
+  - initial condition 
+  - defined limit
+  - counter addition
+```java
+int x = 0;
+while (x <= 5) {
+    System.out.println(x * 5);
+    x ++;
+}
+```
+- sentinel controlled iteration (indefenite control):
+  > The loop condition tests the value of a variable against a
+“sentinel” value.
+```java
+Scanner scanner = new Scanner(System.in);
+
+System.out.porintln("etner number (0 to quit):");
+int x = scanner.nextInt();
+
+while (x != 0) {
+    System.out.println(7 * x);
+    System.out.porintln("etner number (0 to quit):");
+    x = scanner.nextInt();
+
+}
+```
+**use `ctrl+d` for mac, `ctrl+z` for end of file (EOF), it will ends open the file that use while loop. And it is the better way to end a loop with people entering data (the method used above)**
+```java
+while (s.hasNextLine()){
+
 }
 ```
