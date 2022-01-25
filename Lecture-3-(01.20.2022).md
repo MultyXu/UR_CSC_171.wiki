@@ -125,7 +125,7 @@ while (x != 0) {
 ```
 **use `ctrl+d` for mac, `ctrl+z` for end of file (EOF), it will ends open the file that use while loop. And it is the better way to end a loop with people entering data (the method used above)**
 ```java
-while (s.hasNextLine()){
+while (scanner.hasNextLine()){
 
 }
 ```
