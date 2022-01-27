@@ -88,44 +88,91 @@ witch (major) {
 ```
 
 ### 2. Iteration: while & for loop 
-1. while loop
-```java
-    while (statement ture) {
-        // task
-    }
-```
-- counter control iteration (definite control):
-    >The loop condition tests the value of a counter against a
-pre-defined limit.
-  - initial condition 
-  - defined limit
-  - counter addition
-```java
-int x = 0;
-while (x <= 5) {
-    System.out.println(x * 5);
-    x ++;
-}
-```
-- sentinel controlled iteration (indefenite control):
-  > The loop condition tests the value of a variable against a
-“sentinel” value.
-```java
-Scanner scanner = new Scanner(System.in);
+1. **while loop**
+    ```java
+        while (statement ture) {
+            // task
+        }
+    ```
+    - counter control iteration (definite control):
+        >The loop condition tests the value of a counter against a
+    pre-defined limit.
+       - initial condition 
+       - defined limit
+       - counter addition
+        ```java
+        int x = 0;
+        while (x <= 5) {
+            System.out.println(x * 5);
+            x ++;
+        }
+        ```
+    - sentinel controlled iteration (indefenite control):
+        > The loop condition tests the value of a variable against a “sentinel” value.
+        ```java
+        Scanner scanner = new Scanner(System.in);
 
-System.out.porintln("etner number (0 to quit):");
-int x = scanner.nextInt();
+        System.out.porintln("etner number (0 to quit):");
+        int x = scanner.nextInt();
 
-while (x != 0) {
-    System.out.println(7 * x);
-    System.out.porintln("etner number (0 to quit):");
-    x = scanner.nextInt();
+        while (x != 0) {
+            System.out.println(7 * x);
+            System.out.porintln("etner number (0 to quit):");
+            x = scanner.nextInt();
 
-}
-```
+        }
+        ```
+
 **use `ctrl+d` for mac, `ctrl+z` for end of file (EOF), it will ends open the file that use while loop. And it is the better way to end a loop with people entering data (the method used above)**
 ```java
 while (scanner.hasNextLine()){
 
 }
 ```
+
+Q: will this print?
+```java
+int n = 1;
+while (n > 0) {
+    n++;
+}
+System.out.println("print??");
+```
+A: Yes, data type has limit; when reaches the largest number, it goes to the negative. 
+
+2. `do while` loop  
+    It will always do once even though the condition is false.
+    ```java
+    do {
+        ...
+    } while ( boolean );
+    ```
+3. `for` loop  
+   good for counter control iteration
+   ```java
+   for (init; boolean expression; steepper) {
+       
+   }
+
+   for (;;) { // runs forever
+
+   }
+
+   for(;boolean;) { // just a while loop
+
+   }
+   ```
+---
+## loop with string 
+- string methods 
+  - .length(): return length of string 
+  - .charAt(): return the char at the position of string list
+  - .subSequence()
+
+eg. print format string, using charAt(), length(), and for loop, it can 
+
+---
+continue/break   
+    **terminates the current iteration, and start the loop over**  
+increment/decrement operator  
+
