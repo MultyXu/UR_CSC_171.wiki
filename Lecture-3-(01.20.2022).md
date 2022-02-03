@@ -7,28 +7,6 @@
 
 ---
 
-## Some more data type
--  **Boolean Type**: 
-    >it is either true or false. (permitive type)
-   -  relational, logic returns boolean type
--  Relational operatros: 
-    >do comparison 
-   -  <,>,<=,>=
-   -  == (Note, have problems)
-      -  when comparing string, using ==, it compares the address of the string name it points to 
-      -  use compareTo() to translate into ASCII and get the alphabet order
-        > sometimes the same string name point to the same address
-      -  so using `x.equals(h)` to compare string
-        > see StringDemo.java
-       - equal float is not good. Instead, do the subtraction and see whether the number difference is smaller than a very small number. 
--  Logical operators: 
-    >combine logics
-   -  && (AND)
-   -  || (OR)
-   -  !  (NOT)
-
-![Operator Precedence](img/operater_pre.png)  
-
 ## Reading input with Scanners  
 - Note: String is actually a class that has a stream of char
 > Scaner doc: https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Scanner.html
@@ -173,6 +151,5 @@ eg. print format string, using charAt(), length(), and for loop, it can
 
 ---
 continue/break   
-    **terminates the current iteration, and start the loop over**  
+    continue: **terminates the current iteration, and start the loop over**  
 increment/decrement operator  
-
