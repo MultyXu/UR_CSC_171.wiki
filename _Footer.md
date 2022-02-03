@@ -1,2 +1,1 @@
-Author: Ruihan Xu
-Email: multyxu@gmail.com
+Author: Ruihan Xu; Email: multyxu@gmail.com
